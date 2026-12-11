@@ -1,0 +1,28 @@
+[
+  {
+    "name": "SeaHub",
+    "website": "https://www.seahub.com.tr",
+    "type": "Partner",
+    "logo": "/Asserts/partners/seahub-logo.png",
+    "description": "A maritime search and AI platform giving instant access to international maritime conventions, technical manuals, vessel specifications and marine engineering guides."
+  },
+  {
+    "name": "Annur Tech Park",
+    "website": "https://annurtechpark.com",
+    "type": "Workspace Partner",
+    "logo": "/Asserts/partners/annur-tech-park-logo.png",
+    "description": "Virtual office, coworking desks and meeting rooms in Annur, Coimbatore. Business addresses are accepted for GST, MCA and bank account registrations."
+  },
+  {
+    "name": "Infinacx Corporate Solutions Pvt Ltd",
+    "type": "Partner",
+    "logo": "/Asserts/partners/infinacx-logo.png"
+  },
+  {
+    "name": "Finchef India",
+    "website": "https://www.finchefindia.com",
+    "type": "Partner",
+    "logo": "/Asserts/partners/finchef-logo.png",
+    "description": "Online company registration in India. Compare the most popular company types, then register quickly and fully online, with support for business set-up."
+  }
+]

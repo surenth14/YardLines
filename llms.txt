@@ -1,0 +1,42 @@
+# Yardlines
+
+> Yardlines (YARDLINES SOLUTIONS (OPC) PRIVATE LIMITED) is a globally managed solutions company based in Coimbatore, Tamil Nadu, India. It provides managed offshore teams in software development, QA and DevOps, AI and data, back-office operations, and finance and accounting, working in overlapping hours with US, UK and Australian businesses.
+
+## Services
+
+- [Software Development Outsourcing](https://yard-lines.com/software-development-outsourcing): Dedicated software developers, QA engineers and DevOps support from Coimbatore, India, working in overlapping hours with US, UK and Australian companies.
+- [AI and Data Development Outsourcing](https://yard-lines.com/ai-development-outsourcing): AI workflow automation, LLM application development and data engineering teams from Coimbatore, India, for businesses that need AI delivered into production.
+- [Back-Office Outsourcing](https://yard-lines.com/back-office-outsourcing): Accounts payable and receivable, invoice processing, bookkeeping support, data entry and admin support delivered by managed teams from India, with your team keeping approval authority.
+- [Managed Offshore Teams](https://yard-lines.com/offshore-dedicated-team): How a managed offshore team differs from staff augmentation and freelancers, what Yardlines manages on your behalf, and how to start with a pilot.
+- [SaaS and Technology Outsourcing](https://yard-lines.com/saas-technology-outsourcing): Outsourced SaaS development, QA automation and customer support ticket handling from managed teams in India, with bookkeeping support for subscription businesses.
+- [Financial Services Back-Office Outsourcing](https://yard-lines.com/financial-services-outsourcing): Back-office support for financial services firms: transaction reconciliation, audit support and KYC onboarding document work, delivered by managed teams with your compliance team in control.
+- [Professional Services Outsourcing](https://yard-lines.com/professional-services-outsourcing): White-label bookkeeping, tax preparation review and transactional accounting for accounting firms, consultancies and advisors, delivered by managed teams in India under your brand.
+- [E-commerce and Retail Outsourcing](https://yard-lines.com/ecommerce-retail-outsourcing): E-commerce and retail back-office outsourcing: inventory ledger entry, vendor payouts, order matching and multichannel customer helpdesk support from managed teams in India.
+- [Logistics and Transport Back-Office Outsourcing](https://yard-lines.com/logistics-transport-outsourcing): Logistics and transport back-office outsourcing: dispatch sheet digitisation, carrier invoice logs, bill of lading data capture and accounts receivable matching from managed teams in India.
+- [Offshore Teams for Startups](https://yard-lines.com/startup-offshore-teams): Offshore pods for startups and scaleups: software engineering, bookkeeping and operations support from managed teams in India, designed to protect runway and scale with funding.
+
+## Partners
+
+- [Partner programme](https://yard-lines.com/partners): referral, delivery and white-label partnerships.
+
+## Blog
+
+- [How to Outsource Accounts Payable Without Losing Financial Control](https://yard-lines.com/blog/accounts-payable-outsourcing-without-losing-control): A practical guide to outsourcing accounts payable: which tasks to hand over, which approvals to keep, and the controls to put in place first.
+- [Managed Offshore Team or Staff Augmentation: What Is the Difference?](https://yard-lines.com/blog/managed-offshore-team-vs-staff-augmentation): Staff augmentation and managed offshore teams both add capacity, but they differ in who manages the work and who answers for the results. Here is how to choose.
+- [Before You Outsource Software Development to India: A Checklist](https://yard-lines.com/blog/checklist-before-outsourcing-software-development-to-india): A practical checklist for companies considering an offshore software team: ownership, access, communication, quality and how to start.
+- [How to Compare the Cost of an Offshore Developer With a Local Hire](https://yard-lines.com/blog/how-to-compare-offshore-developer-cost-with-local-hiring): What to include when comparing offshore and local software developer costs: salary, benefits, recruitment, management time, tools and overhead.
+- [How Accounting Firms Can Outsource Bookkeeping Without Losing Client Trust](https://yard-lines.com/blog/outsource-bookkeeping-for-accounting-firms): How accounting firms and consultancies can use white-label bookkeeping support: scope, quality control, sign-off and client communication.
+- [Accounts Receivable Outsourcing for SMEs: What the Process Looks Like](https://yard-lines.com/blog/accounts-receivable-outsourcing-for-smes): A step-by-step view of accounts receivable outsourcing for small and medium businesses: invoicing, payment tracking, collections and reconciliation.
+- [Data Entry Outsourcing: Quality Checks That Keep Records Accurate](https://yard-lines.com/blog/data-entry-outsourcing-quality-checks): How to keep outsourced data entry accurate: validation rules, sampling, exception reports and clear feedback loops.
+- [Choosing Your First AI Workflow Automation Project](https://yard-lines.com/blog/ai-workflow-automation-first-project): How to choose a first AI workflow automation project for an operations or product team: selecting the process, defining success and checking results.
+- [How to Hire Dedicated Developers in India: Step by Step](https://yard-lines.com/blog/hire-dedicated-developers-india-steps): A step-by-step guide to hiring a dedicated developer team in India, from defining the roles to onboarding, reviews and scaling.
+- [Logistics Document Processing: What to Outsource and What to Keep](https://yard-lines.com/blog/logistics-document-processing-outsourcing): Which logistics documents and back-office tasks can be outsourced, including dispatch sheets, bills of lading and carrier invoices, and which decisions stay in-house.
+- [An Offshore Team for UK Agencies: Time Zones, Contracts and Control](https://yard-lines.com/blog/offshore-team-for-uk-agencies): How UK agencies can add offshore delivery capacity: time zone overlap, contracting, invoicing and keeping control of client work.
+- [Offshore Teams for Australian Companies: Overlap Hours and Practical Set-up](https://yard-lines.com/blog/offshore-team-for-australian-companies): What Australian companies should consider before using an offshore team in India: overlap hours, communication, data handling and starting small.
+- [White-Label Outsourcing for Consultants and Agencies: A Guide](https://yard-lines.com/blog/white-label-outsourcing-for-consultants): How consultants and agencies can offer outsourced delivery under their own brand: models, responsibilities, quality control and client communication.
+
+## Company
+
+- [Homepage](https://yard-lines.com/): overview, ROI calculator and quote request.
+- Contact: admin@yard-lines.com, +91 9487102863
+- LinkedIn: https://www.linkedin.com/company/yardlines/
