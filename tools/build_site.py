@@ -26,6 +26,8 @@ LEGAL_NAME = "YARDLINES SOLUTIONS (OPC) PRIVATE LIMITED"
 LINKEDIN = "https://www.linkedin.com/company/yardlines/"
 PHONE = "+91 9487102863"
 EMAIL = "admin@yard-lines.com"
+# Google Analytics 4 measurement ID, e.g. "G-XXXXXXXXXX". Leave empty until provided; no tracking code is added while empty.
+GA_MEASUREMENT_ID = "G-ZK00XPR3GC"
 
 STORY_FORMAT = """
 data/partner_stories.json is a list of objects:
@@ -193,6 +195,33 @@ def jsonld_org():
     }
 
 
+def ga_snippet():
+    """GA4 tag. Returns an empty string until GA_MEASUREMENT_ID is set."""
+    if not GA_MEASUREMENT_ID:
+        return ""
+    return (
+        f'<script async src="https://www.googletagmanager.com/gtag/js?id={GA_MEASUREMENT_ID}"></script>'
+        "<script>window.dataLayer = window.dataLayer || [];"
+        "function gtag(){dataLayer.push(arguments);}"
+        "gtag('js', new Date());"
+        f"gtag('config', '{GA_MEASUREMENT_ID}');</script>"
+    )
+
+
+def update_homepage_ga():
+    """Writes the GA4 tag into index.html between the ga markers."""
+    page = ROOT / "index.html"
+    s = page.read_text(encoding="utf-8")
+    start, end = "<!-- ga:start -->", "<!-- ga:end -->"
+    if start not in s or end not in s:
+        return False
+    a = s.index(start) + len(start)
+    b = s.index(end)
+    s = s[:a] + ga_snippet() + s[b:]
+    page.write_text(s, encoding="utf-8", newline="\n")
+    return True
+
+
 def head(title, description, path, schemas):
     url = SITE_URL + path
     scripts = "".join(
@@ -218,6 +247,7 @@ def head(title, description, path, schemas):
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <style>body {{ font-family: 'Plus Jakarta Sans', sans-serif; }}</style>
     {scripts}
+    {ga_snippet()}
 </head>
 """
 
@@ -1692,6 +1722,7 @@ def main():
     write("partners/index.html", build_partners())
     write("industries/index.html", industries_hub())
     update_homepage_partners()
+    update_homepage_ga()
     write("blog/index.html", blog_index())
     for post in BLOG_POSTS:
         write(f"blog/{post['slug']}/index.html", blog_article(post))
