@@ -1547,11 +1547,174 @@ BLOG_POSTS.extend([
     },
 ])
 
+BLOG_POSTS.extend([
+    {
+        "slug": "global-business-services-2026-what-the-data-says",
+        "date": "2026-12-02",
+        "title": "Global Business Services in 2026: What the Latest Data Says",
+        "description": "What recent research says about AI, caution and outsourcing in global business services, and what it means for companies buying outsourced operations.",
+        "summary": "Recent research shows AI starting to deliver measurable productivity gains in business services, while many leaders remain cautious about large new investments. Here is what that means for companies buying outsourced operations.",
+        "cta": ("Discuss an operations assessment", "/back-office-outsourcing"),
+        "body": [
+            ("h2", "Where the market stands"),
+            ("p", "PwC's Global Business Services Index 2026, published in September, reports that AI is starting to produce measurable productivity gains in areas with recurring operational bottlenecks. Half of the business services leaders surveyed say their company already has a defined AI roadmap."),
+            ("h2", "The caution in the data"),
+            ("p", "One in four business services leaders says geopolitical uncertainty has made them less likely to make large new investments. Arrangements that start small, can be measured and can grow or shrink suit that caution."),
+            ("h2", "Outsourcing as a strategic lever"),
+            ("p", "Analysts increasingly describe outsourcing as a route to digital transformation and AI adoption, not only a way to cut cost. Morgan Lewis frames the 2026 shift this way, pointing to global capability centres and global delivery models."),
+            ("h2", "What this means for buyers"),
+            ("ul", [
+                "Measure the outcome you need before agreeing a scope",
+                "Ask how AI is used in the delivery team and where human review stays",
+                "Start with a pilot, then expand on the evidence",
+            ]),
+            ("p", "Yardlines delivers back-office and technology work with agreed review steps and reporting, so each stage can be checked before the next one starts."),
+            ("sources", [
+                ("PwC Global Business Services Index", "https://www.pwc.com/gx/en/1/industries/business-services/global-business-services-index.html"),
+                ("Morgan Lewis: Outsourcing trends for 2026", "https://morganlewis.com/pubs/2026/01/outsourcing-trends-for-2026-ai-gccs-and-global-delivery-models"),
+            ]),
+            ("p", "Figures are taken from published summaries. Check them against the full reports before relying on them."),
+        ],
+    },
+    {
+        "slug": "ai-in-finance-operations-adoption-and-trust",
+        "date": "2026-12-05",
+        "title": "AI in Finance Operations: Adoption Is Rising, Trust Is the Constraint",
+        "description": "Survey data on how finance and operations teams are adopting AI agents, where they still check the output, and which tasks should keep human review.",
+        "summary": "AI use in finance and operations is growing quickly, but teams spend significant time checking the output. The useful question is not whether to use AI, but which steps can run automatically and which need a person to approve them.",
+        "cta": ("Discuss back-office support", "/back-office-outsourcing"),
+        "body": [
+            ("h2", "Adoption is moving fast"),
+            ("p", "A Zapier survey of 513 US business leaders found that use of AI agents in finance rose from 24% in 2025 to 41% in 2026. In operations it rose from 47% to 59%. Document analysis and summarisation, and data extraction and entry, were the most common uses."),
+            ("h2", "Trust is the bottleneck"),
+            ("p", "Finance teams are spending time checking AI output. One survey reports that teams spend about a quarter of their working week checking AI-generated work for accuracy. Trust, data quality and proving the return are the main constraints across the surveys reviewed."),
+            ("h2", "Where human review should stay"),
+            ("ul", [
+                "Payment approvals and journal postings",
+                "Exceptions that affect customers, suppliers or tax",
+                "Any output that feeds a financial report",
+            ]),
+            ("h2", "A practical rule"),
+            ("p", "Automate the repeatable steps, such as capture, matching and routing. Keep decisions and approvals with your team, and measure the accuracy of the automated steps every week."),
+            ("sources", [
+                ("Zapier survey, via CFO Dive", "https://www.cfodive.com/news/finance-teams-ramp-agentic-ai-adoption-zapier-survey/874855/"),
+                ("ITPro: finance teams checking AI output", "https://www.itpro.com/uk/business/business-strategy/finance-teams-are-wasting-a-quarter-of-their-week-checking-ai-slop"),
+            ]),
+            ("p", "Survey sample sizes and definitions of adoption differ between sources, so the percentages are not directly comparable."),
+        ],
+    },
+    {
+        "slug": "freight-forwarding-2026-back-office-efficiency",
+        "date": "2026-12-09",
+        "title": "Freight Forwarding in 2026: Slower Growth Makes Back-Office Efficiency Matter",
+        "description": "Market outlook for freight forwarding in 2026, what slower container growth means for operations, and where back-office work can recover time.",
+        "summary": "Freight forwarding growth is expected to slow in 2026. When margins tighten, manual document work, billing errors and slow receivables cost more, so back-office efficiency becomes a priority.",
+        "cta": ("Discuss freight back-office support", "/logistics-transport-outsourcing"),
+        "body": [
+            ("h2", "Growth is slowing"),
+            ("p", "Transport Intelligence reports that the global freight forwarding market reached €208.1bn in 2025, with 4.4% real-terms growth, and expects growth to slow to about 2.5% in 2026. Other publishers give different estimates, so check the method before comparing them."),
+            ("h2", "Container growth is slowing too"),
+            ("p", "DHL expects container growth to slow from 4% in 2025 to 3% in 2026. Trade lanes will not move together, so volumes will vary by route."),
+            ("h2", "Why back-office efficiency matters more"),
+            ("p", "When margins are tighter, manual document handling, billing errors and slow receivables weigh more heavily. Documents per shipment, invoice matching and proof-of-delivery collection are where operations teams can recover time."),
+            ("h2", "Where to start"),
+            ("ul", [
+                "Measure the documents processed per shipment and the time each takes",
+                "List billing errors and their causes for the last quarter",
+                "Outsource capture and matching work, and keep pricing and carrier decisions in-house",
+            ]),
+            ("sources", [
+                ("Transport Intelligence, via Telsglobal", "https://telsglobal.com/media_center/tels_news/the-global-freight-forwarding-market-growth-will-cool-to-2-5-in-2026/"),
+                ("DHL: Ocean Freight Market Outlook 2026", "https://go.freightforwarding.dhl.com/ocean-freight-market-outlook-2026"),
+            ]),
+            ("p", "Market-size and growth figures vary widely by publisher and method. Check them against the original reports."),
+        ],
+    },
+    {
+        "slug": "offshore-hiring-2026-talent-access",
+        "date": "2026-12-12",
+        "title": "Offshore Hiring in 2026: Access to Talent Matters as Much as Cost",
+        "description": "How offshore hiring in India is changing in 2026: the cost gap, shifting demand toward AI and data roles, and why spreading the delivery footprint reduces risk.",
+        "summary": "Offshore hiring is no longer only a cost decision. Demand is moving toward AI, cloud, cybersecurity and data skills, and buyers are weighing access to talent and continuity alongside price.",
+        "cta": ("Discuss a managed team", "/offshore-dedicated-team"),
+        "body": [
+            ("h2", "Cost is not the only factor"),
+            ("p", "Vendor analysis puts India's cost advantage over US salaries at roughly 70% to 85% at junior levels and 50% to 65% at senior levels. These figures come from providers of offshore services, so treat them as indicative and test them against your own role specifications."),
+            ("h2", "Talent access is becoming the driver"),
+            ("p", "Hiring demand is shifting toward AI, cloud, cybersecurity and data roles. Reporting from June 2026 describes active tech job openings falling to a 28-month low, while demand for specialist skills stayed strong."),
+            ("h2", "Global capability centres are taking a larger share"),
+            ("p", "One report says global capability centres made up around 27% of India's IT hiring demand in 2025, up from around 15% the year before. More companies are building their own offshore teams, which changes the talent available to outsourcing providers."),
+            ("h2", "Spread the risk"),
+            ("p", "Research cited by CIO recommends that enterprises broaden their hiring footprint beyond traditional offshore hubs. Relying on one location is a concentration risk, so plan for continuity, documentation and knowledge sharing across the team."),
+            ("sources", [
+                ("CIO: India tech pay and offshoring dynamics", "https://www.cio.com/article/4083886/india-tech-pay-plunges-40-signaling-a-shift-in-offshoring-dynamics.html"),
+                ("Wisemonk: India cost to talent advantage", "https://www.wisemonk.io/blogs/india-cost-to-talent-advantage.md"),
+            ]),
+            ("p", "Several sources here are vendor or blog content. Treat the cost and share figures as indicative."),
+        ],
+    },
+    {
+        "slug": "nearshoring-trade-shifts-operations",
+        "date": "2026-12-16",
+        "title": "Nearshoring and Trade Shifts: What Changing Trade Lanes Mean for Operations",
+        "description": "How manufacturing diversification and nearshoring change shipment documents and back-office work, and how operations teams can prepare.",
+        "summary": "Manufacturing is diversifying, and trade lanes are shifting with it. Each new route brings its own documents, currencies and exceptions, so operations teams need clear rules for each lane before volumes move.",
+        "cta": ("Discuss a logistics back-office assessment", "/logistics-transport-outsourcing"),
+        "body": [
+            ("h2", "Trade lanes are shifting"),
+            ("p", "Manufacturing is diversifying, and trade lanes are changing with it. Industry outlooks point to growing production and trade hubs in Asia and to Mexico as a nearshoring base for US market access."),
+            ("h2", "What changes for operations teams"),
+            ("ul", [
+                "Shipment documents come from more origins and carriers",
+                "Currency, payment terms and tax treatment vary by lane",
+                "Exception handling needs clear rules for each route",
+            ]),
+            ("h2", "How to prepare"),
+            ("p", "Map your volumes by lane, document the standard for each document type, and check that your systems can handle new routes without manual rework."),
+            ("sources", [
+                ("UPS: 2026 Supply Chain Outlook", "https://www.ups.com/us/en/supplychain/resources/news-and-market-updates/2026-supply-chain-outlook"),
+                ("The Loadstar: freight and supply chains in 2026", "https://theloadstar.com/freight-and-supply-chains-in-2026-key-trends-shaping-the-year-ahead/"),
+            ]),
+            ("p", "Trade volume and lane forecasts change quickly. Check the latest figures before planning capacity."),
+        ],
+    },
+    {
+        "slug": "starting-outsourcing-under-uncertainty",
+        "date": "2026-12-19",
+        "title": "Investing Under Uncertainty: How to Start an Outsourcing Relationship Without Big Commitments",
+        "description": "How to start an outsourcing relationship in uncertain conditions: a defined first step, agreed success measures and clear terms for scaling up or stopping.",
+        "summary": "When buyers are cautious, a well-defined pilot is the safest way to start. Define the process, the measures of success and the decision points before any large commitment.",
+        "cta": ("Request a pilot discussion", "/#quote"),
+        "body": [
+            ("h2", "The caution is real"),
+            ("p", "PwC's 2026 index found that one in four business services leaders says geopolitical uncertainty has made them less likely to make large new investments. Many buyers now prefer arrangements they can test first."),
+            ("h2", "Structure the first step to limit risk"),
+            ("ul", [
+                "A defined process with measurable results, rather than a full function",
+                "A fixed period with agreed review points",
+                "Clear terms for scaling up, scaling down and ending the arrangement",
+            ]),
+            ("h2", "Decide what success looks like"),
+            ("p", "Write down the three measures that will show the pilot worked, such as accuracy, turnaround and backlog. Agree the targets before work starts, and review them with the provider each week."),
+            ("h2", "Keep the decision with you"),
+            ("p", "A good pilot ends with a clear decision to expand, pause or stop, based on the evidence. You should be able to take that decision without being locked in."),
+            ("sources", [
+                ("PwC Global Business Services Index 2026", "https://www.pwc.com/gx/en/1/industries/business-services/global-business-services-index.html"),
+            ]),
+            ("p", "Check the figures against the full report before relying on them."),
+        ],
+    },
+])
+
+
 from datetime import date, timedelta
 
-# Articles are dated from 12 September 2026, three days apart, so every date is in the past.
+# Articles without a set date are dated from 12 September 2026, three days apart, so every date is in the past.
 for _i, _post in enumerate(BLOG_POSTS):
-    _post["date"] = date(2026, 9, 12) + timedelta(days=3 * _i)
+    if "date" in _post:
+        _post["date"] = date.fromisoformat(_post["date"])
+    else:
+        _post["date"] = date(2026, 9, 12) + timedelta(days=3 * _i)
 
 
 def long_date(d):
@@ -1569,6 +1732,16 @@ def render_blocks(blocks):
         elif kind == "ul":
             lis = "".join(f"<li>{esc(i)}</li>" for i in block[1])
             out.append(f'<ul class="list-disc pl-6 space-y-2 text-slate-700 leading-relaxed mb-4">{lis}</ul>')
+        elif kind == "sources":
+            items = "".join(
+                f'<li><a href="{esc(url)}" target="_blank" rel="noopener" class="text-blue-600 hover:underline">{esc(label)}</a></li>'
+                for label, url in block[1]
+            )
+            out.append(
+                '<div class="mt-10 mb-4 bg-slate-50 border border-slate-200 rounded-2xl p-6">'
+                '<p class="text-xs font-bold text-slate-700 uppercase tracking-wider mb-3">Sources</p>'
+                f'<ul class="list-disc pl-6 space-y-2 text-sm">{items}</ul></div>'
+            )
         elif kind == "table":
             headers, rows = block[1], block[2]
             th = "".join(f'<th class="text-left font-bold text-slate-900 px-4 py-3 border-b border-slate-200">{esc(h)}</th>' for h in headers)
