@@ -222,7 +222,7 @@ def update_homepage_ga():
     return True
 
 
-def head(title, description, path, schemas):
+def head(title, description, path, schemas, extra_meta=""):
     url = SITE_URL + path
     scripts = "".join(
         f'<script type="application/ld+json">{json.dumps(s, ensure_ascii=False)}</script>' for s in schemas
@@ -235,6 +235,7 @@ def head(title, description, path, schemas):
     <title>{esc(title)}</title>
     <meta name="description" content="{esc(description)}">
     <meta name="robots" content="index,follow">
+    {extra_meta}
     <link rel="canonical" href="{url}">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Yardlines">
@@ -243,6 +244,9 @@ def head(title, description, path, schemas):
     <meta property="og:url" content="{url}">
     <meta property="og:image" content="{SITE_URL}{LOGO}">
     <link rel="icon" type="image/png" href="{FAVICON}">
+    <link rel="preconnect" href="https://cdn.tailwindcss.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <style>body {{ font-family: 'Plus Jakarta Sans', sans-serif; }}</style>
@@ -415,6 +419,35 @@ def service_schema(name, desc, service_type, path):
     }
 
 
+# Blog articles linked from each service and industry page, chosen by topic.
+RELATED_BY_PATH = {
+    "/software-development-outsourcing": ["checklist-before-outsourcing-software-development-to-india", "hire-dedicated-developers-india-steps", "qa-outsourcing-what-to-expect"],
+    "/ai-development-outsourcing": ["ai-workflow-automation-first-project", "data-security-checklist-offshore-teams", "kpis-for-outsourced-teams"],
+    "/back-office-outsourcing": ["accounts-payable-outsourcing-without-losing-control", "invoice-processing-outsourcing-guide", "outsourced-bookkeeping-checklist-for-smes"],
+    "/offshore-dedicated-team": ["managed-offshore-team-vs-staff-augmentation", "how-to-compare-offshore-developer-cost-with-local-hiring", "keeping-offshore-team-productive-long-term"],
+    "/saas-technology-outsourcing": ["checklist-before-outsourcing-software-development-to-india", "qa-outsourcing-what-to-expect", "data-security-checklist-offshore-teams"],
+    "/financial-services-outsourcing": ["data-security-checklist-offshore-teams", "accounts-payable-outsourcing-without-losing-control", "outsourcing-sla-what-to-include"],
+    "/professional-services-outsourcing": ["outsource-bookkeeping-for-accounting-firms", "outsourced-bookkeeping-checklist-for-smes", "white-label-outsourcing-for-consultants"],
+    "/ecommerce-retail-outsourcing": ["data-entry-outsourcing-quality-checks", "accounts-receivable-outsourcing-for-smes", "kpis-for-outsourced-teams"],
+    "/logistics-transport-outsourcing": ["logistics-document-processing-outsourcing", "freight-forwarder-back-office-outsourcing", "kpis-for-outsourced-teams"],
+    "/startup-offshore-teams": ["hire-dedicated-developers-india-steps", "how-to-compare-offshore-developer-cost-with-local-hiring", "keeping-offshore-team-productive-long-term"],
+}
+
+
+def related_section(path):
+    posts = [p for slug in RELATED_BY_PATH.get(path, []) for p in BLOG_POSTS if p["slug"] == slug]
+    if not posts:
+        return ""
+    cards_html = "".join(
+        f'<a href="/blog/{p["slug"]}" class="block bg-white border border-slate-200 rounded-2xl p-6 shadow-sm hover:border-blue-500 hover:shadow-lg transition-all">'
+        f'<p class="text-xs font-bold text-blue-700 uppercase tracking-wider">{long_date(p["date"])}</p>'
+        f'<h3 class="font-bold text-slate-900 mt-2 mb-2 leading-snug">{esc(p["title"])}</h3>'
+        f'<p class="text-sm text-slate-600 leading-relaxed">{esc(p["description"])}</p></a>'
+        for p in posts
+    )
+    return section("related", "Related guides", f'<div class="grid md:grid-cols-3 gap-6">{cards_html}</div>', tint=True)
+
+
 def build_page(p):
     path = p["path"]
     schemas = [jsonld_org(), breadcrumb(path, p["crumb"]), service_schema(p["h1_plain"], p["description"], p["service_type"], path)]
@@ -425,6 +458,7 @@ def build_page(p):
     for sec_id, title, inner, tint in p["sections"]:
         out += section(sec_id, title, inner, tint)
     out += section("faqs", "Frequently asked questions", faq(p["faqs"]))
+    out += related_section(path)
     out += form("enquiry", p["form_title"], p["form_intro"], p["form_subject"], path, p["form_fields"], p.get("form_button", "Send enquiry"))
     out += footer()
     return out
@@ -1608,7 +1642,12 @@ def blog_article(post):
             {"@type": "ListItem", "position": 3, "name": post["title"], "item": SITE_URL + path},
         ],
     }
-    out = head(post["title"], post["description"], path, [jsonld_org(), crumbs, article_schema])
+    article_meta = (
+        '<meta property="og:type" content="article">'
+        f'<meta property="article:published_time" content="{post["date"].isoformat()}T09:00:00+05:30">'
+        f'<meta property="article:author" content="{esc(BLOG_AUTHOR)}">'
+    )
+    out = head(post["title"], post["description"], path, [jsonld_org(), crumbs, article_schema], article_meta)
     out += header()
     cta_label, cta_href = post["cta"]
     out += f"""<section class="bg-gradient-to-b from-blue-50/40 to-white pt-32 pb-12 border-b border-slate-100">
@@ -1907,8 +1946,14 @@ def write(rel, content):
 
 def site_files(urls):
     lastmod = TODAY
+    def _lastmod(u):
+        for post in BLOG_POSTS:
+            if u == f"/blog/{post['slug']}":
+                return post["date"].isoformat()
+        return lastmod
+
     entries = "".join(
-        f"  <url><loc>{SITE_URL}{u}</loc><lastmod>{lastmod}</lastmod></url>\n" for u in urls
+        f"  <url><loc>{SITE_URL}{u}</loc><lastmod>{_lastmod(u)}</lastmod></url>\n" for u in urls
     )
     sitemap = (
         '<?xml version="1.0" encoding="UTF-8"?>\n'
