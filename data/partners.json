@@ -24,5 +24,19 @@
     "type": "Partner",
     "logo": "/Asserts/partners/finchef-logo.png",
     "description": "Online company registration in India. Compare the most popular company types, then register quickly and fully online, with support for business set-up."
+  },
+  {
+    "name": "Timo Reustle",
+    "website": "https://www.timoreustle.com",
+    "type": "Partner",
+    "logo": "/Asserts/partners/timo-reustle-logo.png",
+    "description": "Advisor and keynote speaker for service leadership, helping organisations turn operational patchwork into a strategic service architecture."
+  },
+  {
+    "name": "KURA",
+    "website": "https://kura770.com",
+    "type": "Partner",
+    "logo": "/Asserts/partners/kura-logo.png",
+    "description": "A private community with five specialist houses: travel, sports, exploration, private aviation and the sea. Every request is arranged personally and in confidence."
   }
 ]
