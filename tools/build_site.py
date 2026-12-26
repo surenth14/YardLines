@@ -1278,11 +1278,246 @@ BLOG_POSTS.extend([
 ])
 
 
+BLOG_POSTS.extend([
+    {
+        "slug": "outsourced-bookkeeping-checklist-for-smes",
+        "title": "Outsourced Bookkeeping Checklist for Small Businesses",
+        "description": "A practical checklist for small businesses outsourcing bookkeeping: records to share, access rules, review routines and monthly reporting.",
+        "summary": "Outsourced bookkeeping works best when the records, access and review routine are agreed before the first month closes. This checklist covers the steps before, during and after go-live.",
+        "cta": ("Discuss bookkeeping support", "/professional-services-outsourcing"),
+        "body": [
+            ("h2", "Before you start"),
+            ("ul", [
+                "Confirm the accounting software and the chart of accounts",
+                "Share bank feeds, card statements and supplier terms",
+                "Agree the cut-off date for the first set of books",
+                "Decide who approves journals and payments on your side",
+            ]),
+            ("h2", "Access and security"),
+            ("ul", [
+                "Give individual logins, never shared passwords",
+                "Limit access to the accounts the work needs",
+                "Put a data handling agreement in place before access is granted",
+                "Remove access as soon as the engagement changes",
+            ]),
+            ("h2", "The monthly routine"),
+            ("ul", [
+                "Transaction coding by a fixed deadline",
+                "Bank and card reconciliation",
+                "Supplier and customer balance checks",
+                "A short list of exceptions for your review",
+                "A month-end report in an agreed format",
+            ]),
+            ("h2", "Review and sign-off"),
+            ("p", "Your team reviews the exceptions and approves the month-end figures. Keep a record of each approval so the trail is clear for audits and advisers."),
+            ("h2", "Signs the arrangement needs attention"),
+            ("ul", [
+                "Exceptions that repeat from month to month",
+                "Reports that arrive late or in a different format",
+                "Coding questions that nobody has written down",
+            ]),
+        ],
+    },
+    {
+        "slug": "invoice-processing-outsourcing-guide",
+        "title": "Invoice Processing Outsourcing: A Practical Guide",
+        "description": "How invoice processing outsourcing works in practice: intake, data capture, matching, approval routing and the controls that keep it reliable.",
+        "summary": "Invoice processing is high volume and rule-based, which makes it a strong candidate for outsourcing. The work is reliable when intake, matching and approval routing are defined in advance.",
+        "cta": ("Discuss invoice processing support", "/back-office-outsourcing"),
+        "body": [
+            ("h2", "What invoice processing covers"),
+            ("ul", [
+                "Collecting invoices from email, portals and post",
+                "Capturing supplier, date, amount and tax details",
+                "Matching invoices to purchase orders and goods receipts",
+                "Routing exceptions and approvals to the right person",
+            ]),
+            ("h2", "Set intake rules first"),
+            ("p", "Decide which mailboxes and portals invoices arrive through, which suppliers send paper invoices, and how duplicates are handled. Clear intake rules remove most exceptions later."),
+            ("h2", "Define matching tolerances"),
+            ("p", "Agree how much variance is acceptable between an invoice and its purchase order before the item is flagged. A written tolerance keeps decisions consistent across the team."),
+            ("h2", "Route approvals in your system"),
+            ("p", "Approvals should follow your authority matrix. The outsourced team prepares each invoice for approval, and your approver decides whether to pay."),
+            ("h2", "Track turnaround and accuracy"),
+            ("ul", [
+                "Time from receipt to approval",
+                "Share of invoices matched on the first pass",
+                "Errors found in sampling, by supplier",
+            ]),
+        ],
+    },
+    {
+        "slug": "kpis-for-outsourced-teams",
+        "title": "Key Performance Measures for Outsourced Teams",
+        "description": "The measures that show whether an outsourced team is performing well: accuracy, turnaround, responsiveness, backlog and rework, and how to report them.",
+        "summary": "An outsourced team should be measured on outcomes you have agreed in advance. A short set of measures, reviewed on a fixed schedule, shows whether the work is on track.",
+        "cta": ("Discuss a managed team", "/offshore-dedicated-team"),
+        "body": [
+            ("h2", "Choose measures that match the work"),
+            ("p", "Pick measures that reflect the outcome you care about. Too many measures hide the important ones, so start with five or fewer."),
+            ("h2", "Five measures to start with"),
+            ("ul", [
+                "Accuracy: errors found in sampling, as a share of items checked",
+                "Turnaround: time from request or receipt to completion",
+                "Responsiveness: time to acknowledge and resolve an issue",
+                "Backlog: work waiting at the end of each week",
+                "Rework: items returned for correction",
+            ]),
+            ("h2", "Set targets before go-live"),
+            ("p", "Agree the target for each measure during scoping. A target agreed after the work starts is hard to enforce and easy to dispute."),
+            ("h2", "Review on a fixed cycle"),
+            ("p", "Hold a weekly review of the numbers and a monthly review of trends. Use the same definitions every time, so the figures can be compared over months."),
+            ("h2", "What good reporting includes"),
+            ("ul", [
+                "The measures and targets, with actual results",
+                "The main exceptions and what was done about them",
+                "Changes planned for the coming period",
+            ]),
+        ],
+    },
+    {
+        "slug": "outsourcing-sla-what-to-include",
+        "title": "Service Level Agreements for Outsourcing: What to Include",
+        "description": "What a service level agreement for outsourced work should cover: scope, service levels, reporting, escalation, changes and exit terms.",
+        "summary": "A service level agreement turns intentions into measurable commitments. The most useful ones are short, specific and tied to measures that both sides can check.",
+        "cta": ("Discuss the terms of a pilot", "/partners"),
+        "body": [
+            ("h2", "Scope of work"),
+            ("p", "Describe the processes, volumes and systems covered. Anything not listed is out of scope until it is agreed in writing."),
+            ("h2", "Service levels"),
+            ("ul", [
+                "The measure, its definition and how it is calculated",
+                "The target and the period it applies to",
+                "What happens when a target is missed",
+            ]),
+            ("h2", "Reporting and reviews"),
+            ("p", "State the report format, its frequency and the review meeting. Agree who attends from each side and how decisions are recorded."),
+            ("h2", "Escalation"),
+            ("p", "Set out the steps for raising issues, the people at each level and the response time expected. A short escalation path stops small problems from growing."),
+            ("h2", "Changes and exit"),
+            ("ul", [
+                "How changes to scope or volume are requested and priced",
+                "Notice periods for ending the arrangement",
+                "Handover of documents, access and knowledge when it ends",
+            ]),
+        ],
+    },
+    {
+        "slug": "qa-outsourcing-what-to-expect",
+        "title": "QA Outsourcing: What to Expect in the First 90 Days",
+        "description": "A realistic view of outsourced QA and test automation: the first weeks, the test plan, automation coverage and how quality is reported.",
+        "summary": "Outsourced QA works best when the first weeks are used to learn the product and agree how quality is measured. Expectations are clearer when the first 90 days are planned in stages.",
+        "cta": ("Discuss QA and test automation", "/software-development-outsourcing"),
+        "body": [
+            ("h2", "Weeks 1 to 2: learn the product"),
+            ("p", "The QA team reviews the product, the existing test cases and the defect history. It agrees the environments, test data and defect workflow with your developers."),
+            ("h2", "Weeks 3 to 6: build the test plan"),
+            ("ul", [
+                "Priority areas and the risks behind them",
+                "Manual test cases for release-critical flows",
+                "Agreed severity levels for defects",
+            ]),
+            ("h2", "Weeks 7 to 12: automate and report"),
+            ("p", "Automation starts with stable, high-value tests. Results are reported after each build, and flaky tests are tracked and fixed rather than ignored."),
+            ("h2", "What to measure"),
+            ("ul", [
+                "Defects found before and after release",
+                "Test coverage of agreed critical flows",
+                "Time to run the regression suite",
+            ]),
+            ("h2", "Keep developers in the loop"),
+            ("p", "Quality improves when testers and developers review defects together. A short weekly triage meeting stops defects sitting unassigned."),
+        ],
+    },
+    {
+        "slug": "freight-forwarder-back-office-outsourcing",
+        "title": "Back-Office Outsourcing for Freight Forwarders",
+        "description": "How freight forwarders can outsource back-office work: shipment documents, carrier invoices, customer billing and receivables, with clear controls.",
+        "summary": "Freight forwarders handle many documents for every shipment. Outsourcing the document-heavy back-office tasks frees operations staff, while pricing and carrier decisions stay in-house.",
+        "cta": ("Discuss freight back-office support", "/logistics-transport-outsourcing"),
+        "body": [
+            ("h2", "Tasks that suit outsourcing"),
+            ("ul", [
+                "Shipment data entry from booking and dispatch records",
+                "Logging and matching carrier invoices to shipments",
+                "Preparing customer invoices from agreed data",
+                "Tracking receivables and proofs of delivery",
+            ]),
+            ("h2", "Keep pricing and carrier decisions in-house"),
+            ("p", "Rate quotes, carrier selection and customer exceptions depend on commercial judgement. These stay with your team, which receives the exceptions list from the outsourced team."),
+            ("h2", "Standardise the documents"),
+            ("p", "Agree the fields, formats and rules for incomplete shipments before work starts. A clear standard keeps output consistent across trade lanes and staff."),
+            ("h2", "Control the systems"),
+            ("p", "Use individual logins with access limited to the workflow. Log every change in the transport and accounting systems, so billing errors can be traced."),
+            ("h2", "Measure what matters to operations"),
+            ("ul", [
+                "Documents processed per day, by type",
+                "Invoices matched on the first pass",
+                "Billing errors found after issue",
+            ]),
+        ],
+    },
+    {
+        "slug": "data-security-checklist-offshore-teams",
+        "title": "Data Security Checklist for Offshore Teams",
+        "description": "A practical data security checklist for businesses working with offshore teams: access control, device rules, data handling, confidentiality and offboarding.",
+        "summary": "Security is one of the first questions buyers ask about offshore work. A short, written checklist shows what is protected, who can access it and what happens when someone leaves.",
+        "cta": ("Discuss our security approach", "/#why-us"),
+        "body": [
+            ("h2", "Access control"),
+            ("ul", [
+                "Individual logins, with multi-factor authentication where available",
+                "Access limited to the systems each role needs",
+                "Access reviewed on a fixed schedule",
+            ]),
+            ("h2", "Devices and networks"),
+            ("ul", [
+                "Company-managed or approved devices only",
+                "Encrypted disks and screen locks",
+                "No copies of client data on personal storage",
+            ]),
+            ("h2", "Data handling"),
+            ("ul", [
+                "Agreed rules for where data is stored and processed",
+                "Retention and deletion periods in writing",
+                "A process for reporting security incidents within a set time",
+            ]),
+            ("h2", "Confidentiality"),
+            ("p", "Team members sign confidentiality terms, and a non-disclosure agreement covers the engagement. Staff training on handling client data is recorded."),
+            ("h2", "Offboarding"),
+            ("p", "When a person leaves the project, their access is removed the same day and their devices are checked. The removal is logged and confirmed to you."),
+        ],
+    },
+    {
+        "slug": "keeping-offshore-team-productive-long-term",
+        "title": "How to Keep an Offshore Team Productive Over a Long Engagement",
+        "description": "How to keep an offshore team productive and engaged over a long engagement: knowledge sharing, reviews, goals and regular reset points.",
+        "summary": "Most offshore engagements start well and drift later. Regular reviews, shared knowledge and agreed reset points keep the team focused and the output consistent.",
+        "cta": ("Talk to us about your team", "/offshore-dedicated-team"),
+        "body": [
+            ("h2", "Keep knowledge in writing"),
+            ("p", "Maintain runbooks, process notes and a decision log. Documented knowledge protects the work when people change and helps new team members become productive faster."),
+            ("h2", "Schedule reviews, not just reports"),
+            ("ul", [
+                "A weekly delivery review with your product or operations lead",
+                "A monthly review of goals, measures and priorities",
+                "A quarterly review of the team's scope and skills",
+            ]),
+            ("h2", "Give the team clear goals"),
+            ("p", "A team that knows what success looks like makes better decisions. Share the business context behind priorities, not only the task list."),
+            ("h2", "Plan reset points"),
+            ("p", "Every few months, check whether the scope, team size and skills still fit the work. Adjust deliberately rather than letting the arrangement drift."),
+            ("h2", "Recognise good work"),
+            ("p", "Share results and give specific, timely feedback. Recognition keeps quality and motivation high over a long engagement."),
+        ],
+    },
+])
+
 from datetime import date, timedelta
 
-# Articles are dated from 12 September 2026, five days apart, so every date is in the past.
+# Articles are dated from 12 September 2026, three days apart, so every date is in the past.
 for _i, _post in enumerate(BLOG_POSTS):
-    _post["date"] = date(2026, 9, 12) + timedelta(days=5 * _i)
+    _post["date"] = date(2026, 9, 12) + timedelta(days=3 * _i)
 
 
 def long_date(d):
